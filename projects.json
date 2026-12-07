@@ -60,8 +60,8 @@
       "updated": "2026-11-16"
     },
     {
-      "name": "coldberth",
-      "description": "Coldberth: one-script Linux setup for Hermes Agent + vLLM self-hosting",
+      "name": "billet",
+      "description": "Billet: local inference stock for the Tang fleet — Hermes Agent + vLLM on your GPU",
       "language": "Shell",
       "topics": [
         "agents",
@@ -75,14 +75,14 @@
       "category": "Agents",
       "status": "Active",
       "stars": 0,
-      "github": "https://github.com/DataKnifeAI/coldberth",
+      "github": "https://github.com/DataKnifeAI/billet",
       "gitlab": null,
-      "homepage": "https://dataknifeai.github.io/coldberth/",
+      "homepage": "https://dataknifeai.github.io/billet/",
       "updated": "2026-11-15"
     },
     {
-      "name": "fleetshade",
-      "description": "Fleetshade: DataKnife agent fleet status board (k8s · Cursor/Hermes · GitHub/GitLab issue backlog)",
+      "name": "hamon",
+      "description": "Hamon: observe the temper line — agent status board (k8s · Cursor/Hermes · issue backlog)",
       "language": "HTML",
       "topics": [
         "agents",
@@ -96,14 +96,14 @@
       "category": "Agents",
       "status": null,
       "stars": 0,
-      "github": "https://github.com/DataKnifeAI/fleetshade",
+      "github": "https://github.com/DataKnifeAI/hamon",
       "gitlab": null,
       "homepage": null,
       "updated": "2026-11-15"
     },
     {
-      "name": "helmrail",
-      "description": "Helmrail: Rust Kubernetes control plane for agent fleets (classes, sandboxes, dependencies, on-demand workers)",
+      "name": "bolster",
+      "description": "Bolster: fasten agents into the cluster — Rust k8s control plane (classes, sandboxes, on-demand workers)",
       "language": "Rust",
       "topics": [
         "agents",
@@ -118,28 +118,28 @@
       "category": "Agents",
       "status": "Design",
       "stars": 1,
-      "github": "https://github.com/DataKnifeAI/helmrail",
+      "github": "https://github.com/DataKnifeAI/bolster",
       "gitlab": null,
       "homepage": null,
       "updated": "2026-11-15"
     },
     {
-      "name": "slashbay",
-      "description": "Slashbay: issue webhook intake, cheap-LLM triage, Coder workspace berth, and coding-agent dispatch for the DataKnifeAI fleet.",
+      "name": "inferge",
+      "description": "Inferge: inference forged — RSI plane with work board, OpenRouter triage, and warm workers for the DataKnifeAI fleet.",
       "language": "Python",
       "topics": [
         "agents",
         "automation",
-        "coder",
         "control-plane",
         "github",
-        "gitlab"
+        "gitlab",
+        "rsi"
       ],
       "category": "Agents",
       "status": "Active",
       "stars": 0,
-      "github": "https://github.com/DataKnifeAI/slashbay",
-      "gitlab": "https://gitlab.com/dk-raas/dkai/agents/slashbay",
+      "github": "https://github.com/DataKnifeAI/inferge",
+      "gitlab": "https://gitlab.com/dk-raas/dkai/agents/inferge",
       "homepage": null,
       "updated": "2026-11-15"
     },
@@ -173,7 +173,7 @@
         "cursor",
         "developer-tools",
         "lint",
-        "slashbay",
+        "inferge",
         "verification"
       ],
       "category": "Agents",

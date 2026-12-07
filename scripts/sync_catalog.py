@@ -25,10 +25,10 @@ GITLAB_GROUP = "dk-raas/dkai"
 SKIP_NAMES = {".github", "gitlab-profile", "dataknife.ai"}
 
 CATEGORIES = {
-    "helmrail": "Agents",
-    "slashbay": "Agents",
-    "coldberth": "Agents",
-    "fleetshade": "Agents",
+    "bolster": "Agents",
+    "inferge": "Agents",
+    "billet": "Agents",
+    "hamon": "Agents",
     "dockfire": "Platform",
     "agent-skills": "Agents",
     "agent-workspace": "Agents",
@@ -65,10 +65,10 @@ CATEGORIES = {
 CATEGORY_ORDER = ["Agents", "MCP", "Platform", "Apps"]
 
 STATUS = {
-    "helmrail": "Design",
-    "slashbay": "Active",
+    "bolster": "Design",
+    "inferge": "Active",
     "dockfire": "Active",
-    "coldberth": "Active",
+    "billet": "Active",
     "pulseblade": "Active",
     "agent-hub": "Live",
     "palworld-operator": "Beta",
@@ -80,7 +80,7 @@ LIVE = {
     "high-command-ui": "https://hc.dataknife.ai/",
     "dont-ship": "https://ds.dataknife.ai/",
     "agent-hub": "https://dataknifeai.github.io/agent-hub/",
-    "coldberth": "https://dataknifeai.github.io/coldberth/",
+    "billet": "https://dataknifeai.github.io/billet/",
     "dockfire": "https://dockfire.dataknife.net/",
 }
 

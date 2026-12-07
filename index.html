@@ -89,37 +89,36 @@
 
         <article class="feature feature-lead">
           <div class="feature-media">
-            <img src="assets/helmrail.jpg" alt="Helmrail concept art: a control plane rail directing a fleet of agent vessels" width="1200" height="800" loading="lazy" />
+            <img src="assets/inferge.jpg" alt="Inferge hero: inference forged — RSI work board and warm workers" width="1200" height="800" loading="lazy" />
           </div>
           <div class="feature-body">
             <p class="feature-kicker">Agent pipeline</p>
-            <h3>Issues in, agents out</h3>
+            <h3>Issues in, verified work out</h3>
             <p>
-              An issue opened on GitHub or GitLab is triaged by a small model, escalated when
-              confidence is low, and, if it is real work, handed to a coding agent inside a fresh
-              Coder workspace. The result comes back as a comment on the issue.
+              An issue opened on GitHub or GitLab is triaged by a cheap model, escalated when
+              confidence is low, and, if it is real work, claimed by a warm Inferge worker.
+              The worker must pass <code>make verify</code> / Tang before the board moves on.
             </p>
             <ol class="pipeline" aria-label="Pipeline stages">
-              <li><span>Webhook</span>GitHub / GitLab issue</li>
-              <li><span>Triage</span>gpt-5-nano, escalate below 0.7</li>
-              <li><span>Berth</span>Fresh Coder workspace</li>
-              <li><span>Dispatch</span>Cursor CLI coding agent</li>
-              <li><span>Report</span>Comment and label</li>
+              <li><span>Observe</span>Webhook / board card</li>
+              <li><span>Plan</span>OpenRouter triage</li>
+              <li><span>Act</span>Warm inferge-worker</li>
+              <li><span>Verify</span>Tang / make verify</li>
+              <li><span>Learn</span>Harden failed checks</li>
             </ol>
             <ul class="repo-trio">
               <li>
-                <a href="https://github.com/DataKnifeAI/slashbay" target="_blank" rel="noopener noreferrer">slashbay</a>
+                <a href="https://github.com/DataKnifeAI/inferge" target="_blank" rel="noopener noreferrer">inferge</a>
                 <span class="status status-active">Active</span>
-                <p>Intake, triage, berth, and dispatch.</p>
+                <p>RSI plane — board, triage, warm workers.</p>
               </li>
               <li>
-                <a href="https://github.com/DataKnifeAI/fleetshade" target="_blank" rel="noopener noreferrer">fleetshade</a>
-                <p>Observe-only fleet status board.</p>
+                <a href="https://github.com/DataKnifeAI/tang" target="_blank" rel="noopener noreferrer">tang</a>
+                <p>Verify spine — packs and skills.</p>
               </li>
               <li>
-                <a href="https://github.com/DataKnifeAI/helmrail" target="_blank" rel="noopener noreferrer">helmrail</a>
-                <span class="status status-design">Design</span>
-                <p>Rust control plane for agent fleets on Kubernetes.</p>
+                <a href="https://github.com/DataKnifeAI/hamon" target="_blank" rel="noopener noreferrer">hamon</a>
+                <p>Observe the temper line — status only.</p>
               </li>
             </ul>
           </div>
@@ -175,7 +174,7 @@
               </p>
               <ul class="repo-trio">
                 <li>
-                  <a href="https://github.com/DataKnifeAI/coldberth" target="_blank" rel="noopener noreferrer">coldberth</a>
+                  <a href="https://github.com/DataKnifeAI/billet" target="_blank" rel="noopener noreferrer">billet</a>
                   <span class="status status-active">Active</span>
                   <p>One-script Linux setup for Hermes Agent + vLLM self-hosting.</p>
                 </li>
@@ -191,8 +190,8 @@
                 </li>
               </ul>
               <p class="feature-links">
-                <a href="https://dataknifeai.github.io/coldberth/" target="_blank" rel="noopener noreferrer">coldberth docs</a>
-                <a href="https://github.com/DataKnifeAI/coldberth" target="_blank" rel="noopener noreferrer">coldberth</a>
+                <a href="https://dataknifeai.github.io/billet/" target="_blank" rel="noopener noreferrer">billet docs</a>
+                <a href="https://github.com/DataKnifeAI/billet" target="_blank" rel="noopener noreferrer">billet</a>
                 <a href="https://github.com/DataKnifeAI/freya" target="_blank" rel="noopener noreferrer">freya</a>
               </p>
             </div>
@@ -311,7 +310,7 @@
           <article>
             <h3>Agent control plane</h3>
             <p>Fleet orchestration, sandboxes, and on-demand workers on Kubernetes.</p>
-            <p class="layer-repos"><a href="https://github.com/DataKnifeAI/helmrail" target="_blank" rel="noopener noreferrer">helmrail</a> <a href="https://github.com/DataKnifeAI/slashbay" target="_blank" rel="noopener noreferrer">slashbay</a> <a href="https://github.com/DataKnifeAI/fleetshade" target="_blank" rel="noopener noreferrer">fleetshade</a> <a href="https://github.com/DataKnifeAI/dockfire" target="_blank" rel="noopener noreferrer">dockfire</a></p>
+            <p class="layer-repos"><a href="https://github.com/DataKnifeAI/bolster" target="_blank" rel="noopener noreferrer">bolster</a> <a href="https://github.com/DataKnifeAI/inferge" target="_blank" rel="noopener noreferrer">inferge</a> <a href="https://github.com/DataKnifeAI/hamon" target="_blank" rel="noopener noreferrer">hamon</a> <a href="https://github.com/DataKnifeAI/dockfire" target="_blank" rel="noopener noreferrer">dockfire</a></p>
           </article>
           <article>
             <h3>Tooling surface</h3>
@@ -326,7 +325,7 @@
           <article>
             <h3>Local and API models</h3>
             <p>Self-hosted inference when you want agency, cloud APIs when you want reach.</p>
-            <p class="layer-repos"><a href="https://github.com/DataKnifeAI/coldberth" target="_blank" rel="noopener noreferrer">coldberth</a> <a href="https://github.com/DataKnifeAI/freya" target="_blank" rel="noopener noreferrer">freya</a></p>
+            <p class="layer-repos"><a href="https://github.com/DataKnifeAI/billet" target="_blank" rel="noopener noreferrer">billet</a> <a href="https://github.com/DataKnifeAI/freya" target="_blank" rel="noopener noreferrer">freya</a></p>
           </article>
         </div>
       </section>
