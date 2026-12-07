@@ -25,10 +25,10 @@ GITLAB_GROUP = "dk-raas/dkai"
 SKIP_NAMES = {".github", "gitlab-profile", "dataknife.ai"}
 
 CATEGORIES = {
-    "helmrail": "Agents",
-    "slashbay": "Agents",
-    "coldberth": "Agents",
-    "fleetshade": "Agents",
+    "bolster": "Agents",
+    "inferge": "Agents",
+    "billet": "Agents",
+    "hamon": "Agents",
     "dockfire": "Platform",
     "agent-skills": "Agents",
     "agent-workspace": "Agents",
@@ -65,10 +65,10 @@ CATEGORIES = {
 CATEGORY_ORDER = ["Agents", "MCP", "Platform", "Apps"]
 
 STATUS = {
-    "helmrail": "Design",
-    "slashbay": "Active",
+    "bolster": "Design",
+    "inferge": "Active",
     "dockfire": "Active",
-    "coldberth": "Active",
+    "billet": "Active",
     "pulseblade": "Active",
     "agent-hub": "Live",
     "palworld-operator": "Beta",
@@ -80,8 +80,25 @@ LIVE = {
     "high-command-ui": "https://hc.dataknife.ai/",
     "dont-ship": "https://ds.dataknife.ai/",
     "agent-hub": "https://dataknifeai.github.io/agent-hub/",
-    "coldberth": "https://dataknifeai.github.io/coldberth/",
+    "billet": "https://dataknifeai.github.io/billet/",
     "dockfire": "https://dockfire.dataknife.net/",
+}
+
+# GitHub about text is shorter, or site_text would rewrite the em dash.
+# These blurbs are what the public index should keep after a refresh.
+DESCRIPTIONS = {
+    "billet": "Billet: local inference stock for the Tang fleet — Hermes Agent + vLLM on your GPU",
+    "hamon": "Hamon: observe the temper line — agent status board (k8s · Cursor/Hermes · issue backlog)",
+    "bolster": "Bolster: fasten agents into the cluster — Rust k8s control plane (classes, sandboxes, on-demand workers)",
+    "inferge": "Inferge: inference forged — RSI plane with work board, OpenRouter triage, and warm workers for the DataKnifeAI fleet.",
+}
+
+# Public GitLab project path until that mirror is renamed.
+GITLAB_MIRROR_ALIAS = {
+    "inferge": "slashbay",
+    "billet": "coldberth",
+    "bolster": "helmrail",
+    "hamon": "fleetshade",
 }
 
 
@@ -167,6 +184,23 @@ def site_text(value: str) -> str:
     return ": ".join(parts).replace("\u2014", ": ")
 
 
+def catalog_description(name: str, raw: str) -> str:
+    pinned = DESCRIPTIONS.get(name)
+    if pinned:
+        return pinned
+    return site_text(raw)
+
+
+def gitlab_mirror(name: str, gitlab_by_name: dict[str, dict]) -> dict | None:
+    mirror = gitlab_by_name.get(name)
+    if mirror:
+        return mirror
+    alias = GITLAB_MIRROR_ALIAS.get(name)
+    if not alias:
+        return None
+    return gitlab_by_name.get(alias)
+
+
 def main() -> None:
     gh_repos = github_repos()
     fork_names = {repo["name"] for repo in gh_repos if repo.get("fork")}
@@ -194,11 +228,13 @@ def main() -> None:
     for repo in originals:
         name = repo["name"]
         seen.add(name)
-        mirror = gitlab_by_name.get(name)
+        mirror = gitlab_mirror(name, gitlab_by_name)
+        if mirror:
+            seen.add(str(mirror.get("path") or mirror.get("name") or ""))
         catalog.append(
             {
                 "name": name,
-                "description": site_text((repo.get("description") or "").strip()),
+                "description": catalog_description(name, (repo.get("description") or "").strip()),
                 "language": repo.get("language") or "",
                 "topics": repo.get("topics") or [],
                 "category": category_for(name),
@@ -217,7 +253,7 @@ def main() -> None:
         catalog.append(
             {
                 "name": name,
-                "description": site_text((project.get("description") or "").strip()),
+                "description": catalog_description(name, (project.get("description") or "").strip()),
                 "language": "",
                 "topics": project.get("topics") or [],
                 "category": category_for(name),
