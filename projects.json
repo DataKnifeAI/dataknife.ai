@@ -61,7 +61,7 @@
     },
     {
       "name": "billet",
-      "description": "Billet: local inference stock for the Tang fleet — Hermes Agent + vLLM on your GPU",
+      "description": "Billet: local inference stock for the Tang fleet \u2014 Hermes Agent + vLLM on your GPU",
       "language": "Shell",
       "topics": [
         "agents",
@@ -82,7 +82,7 @@
     },
     {
       "name": "hamon",
-      "description": "Hamon: observe the temper line — agent status board (k8s · Cursor/Hermes · issue backlog)",
+      "description": "Hamon: observe the temper line \u2014 agent status board (k8s \u00b7 Cursor/Hermes \u00b7 issue backlog)",
       "language": "HTML",
       "topics": [
         "agents",
@@ -103,7 +103,7 @@
     },
     {
       "name": "bolster",
-      "description": "Bolster: fasten agents into the cluster — Rust k8s control plane (classes, sandboxes, on-demand workers)",
+      "description": "Bolster: fasten agents into the cluster \u2014 Rust k8s control plane (classes, sandboxes, dependencies, on-demand workers)",
       "language": "Rust",
       "topics": [
         "agents",
@@ -125,7 +125,7 @@
     },
     {
       "name": "inferge",
-      "description": "Inferge: inference forged — RSI plane with work board, OpenRouter triage, and warm workers for the DataKnifeAI fleet.",
+      "description": "Inferge: inference forged \u2014 RSI plane with work board, OpenRouter triage, and warm workers for the DataKnifeAI fleet.",
       "language": "Python",
       "topics": [
         "agents",

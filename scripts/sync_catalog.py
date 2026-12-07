@@ -96,6 +96,9 @@ DESCRIPTIONS = {
 # Public GitLab project path until that mirror is renamed.
 GITLAB_MIRROR_ALIAS = {
     "inferge": "slashbay",
+    "billet": "coldberth",
+    "bolster": "helmrail",
+    "hamon": "fleetshade",
 }
 
 
