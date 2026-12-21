@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-17",
+  "generated": "2026-12-21",
   "categories": [
     "Agents",
     "MCP",
@@ -7,221 +7,6 @@
     "Apps"
   ],
   "projects": [
-    {
-      "name": "stoat-operator",
-      "description": "Kubernetes operator for Stoat self-hosted chat instances (umbrella CR for the stoatchat/self-hosted stack)",
-      "language": "Go",
-      "topics": [],
-      "category": "Apps",
-      "status": null,
-      "stars": 0,
-      "github": "https://github.com/DataKnifeAI/stoat-operator",
-      "gitlab": null,
-      "homepage": null,
-      "updated": "2026-11-17"
-    },
-    {
-      "name": "dockfire",
-      "description": "Dockfire: homelab health overview with deep links into admin pages",
-      "language": "JavaScript",
-      "topics": [],
-      "category": "Platform",
-      "status": "Active",
-      "stars": 0,
-      "github": "https://github.com/DataKnifeAI/dockfire",
-      "gitlab": "https://gitlab.com/dk-raas/dkai/dockfire",
-      "homepage": "https://dockfire.dataknife.net/",
-      "updated": "2026-11-17"
-    },
-    {
-      "name": "bedrock-operator",
-      "description": "Kubernetes operator for Minecraft Bedrock Dedicated Server",
-      "language": "Go",
-      "topics": [],
-      "category": "Apps",
-      "status": null,
-      "stars": 0,
-      "github": "https://github.com/DataKnifeAI/bedrock-operator",
-      "gitlab": null,
-      "homepage": "https://dataknifeai.github.io/bedrock-operator/",
-      "updated": "2026-11-17"
-    },
-    {
-      "name": "dragonwilds-operator",
-      "description": "Kubernetes operator for RuneScape: Dragonwilds dedicated servers",
-      "language": "Go",
-      "topics": [],
-      "category": "Apps",
-      "status": null,
-      "stars": 0,
-      "github": "https://github.com/DataKnifeAI/dragonwilds-operator",
-      "gitlab": null,
-      "homepage": "https://dataknifeai.github.io/dragonwilds-operator/",
-      "updated": "2026-11-16"
-    },
-    {
-      "name": "billet",
-      "description": "Billet: local inference stock for the Tang fleet \u2014 Hermes Agent + vLLM on your GPU",
-      "language": "Shell",
-      "topics": [
-        "agents",
-        "ai",
-        "hermes",
-        "llm",
-        "local-llm",
-        "shell",
-        "vllm"
-      ],
-      "category": "Agents",
-      "status": "Active",
-      "stars": 0,
-      "github": "https://github.com/DataKnifeAI/billet",
-      "gitlab": null,
-      "homepage": "https://dataknifeai.github.io/billet/",
-      "updated": "2026-11-15"
-    },
-    {
-      "name": "hamon",
-      "description": "Hamon: observe the temper line \u2014 agent status board (k8s \u00b7 Cursor/Hermes \u00b7 issue backlog)",
-      "language": "HTML",
-      "topics": [
-        "agents",
-        "ai",
-        "cursor",
-        "dashboard",
-        "hermes",
-        "kubernetes",
-        "monitoring"
-      ],
-      "category": "Agents",
-      "status": null,
-      "stars": 0,
-      "github": "https://github.com/DataKnifeAI/hamon",
-      "gitlab": null,
-      "homepage": null,
-      "updated": "2026-11-15"
-    },
-    {
-      "name": "bolster",
-      "description": "Bolster: fasten agents into the cluster \u2014 Rust k8s control plane (classes, sandboxes, dependencies, on-demand workers)",
-      "language": "Rust",
-      "topics": [
-        "agents",
-        "ai",
-        "control-plane",
-        "hermes",
-        "kubernetes",
-        "llm",
-        "operator",
-        "rust"
-      ],
-      "category": "Agents",
-      "status": "Design",
-      "stars": 1,
-      "github": "https://github.com/DataKnifeAI/bolster",
-      "gitlab": null,
-      "homepage": null,
-      "updated": "2026-11-15"
-    },
-    {
-      "name": "inferge",
-      "description": "Inferge: inference forged \u2014 RSI plane with work board, OpenRouter triage, and warm workers for the DataKnifeAI fleet.",
-      "language": "Python",
-      "topics": [
-        "agents",
-        "automation",
-        "control-plane",
-        "github",
-        "gitlab",
-        "rsi"
-      ],
-      "category": "Agents",
-      "status": "Active",
-      "stars": 0,
-      "github": "https://github.com/DataKnifeAI/inferge",
-      "gitlab": "https://gitlab.com/dk-raas/dkai/agents/slashbay",
-      "homepage": null,
-      "updated": "2026-11-15"
-    },
-    {
-      "name": "pulseblade",
-      "description": "Pulseblade: agent-first infrastructure monitor. MCP-native telemetry, change checkpoints, and gated remediation for hosts, containers, and clusters.",
-      "language": "Rust",
-      "topics": [
-        "agents",
-        "aiops",
-        "mcp",
-        "monitoring",
-        "observability",
-        "rust",
-        "self-hosted"
-      ],
-      "category": "Platform",
-      "status": "Active",
-      "stars": 0,
-      "github": "https://github.com/DataKnifeAI/pulseblade",
-      "gitlab": "https://gitlab.com/dk-raas/dkai/pulseblade",
-      "homepage": null,
-      "updated": "2026-11-15"
-    },
-    {
-      "name": "tang",
-      "description": "Tang: the structural spine (verify-first agent foundations for the DataKnifeAI fleet)",
-      "language": "Shell",
-      "topics": [
-        "agents",
-        "cursor",
-        "developer-tools",
-        "lint",
-        "inferge",
-        "verification"
-      ],
-      "category": "Agents",
-      "status": null,
-      "stars": 0,
-      "github": "https://github.com/DataKnifeAI/tang",
-      "gitlab": null,
-      "homepage": "https://github.com/DataKnifeAI/tang",
-      "updated": "2026-11-15"
-    },
-    {
-      "name": "dont-ship",
-      "description": "D.O.N.T. Ship: Definitely Not On Time. Delivering Outcomes, Not Timelines.",
-      "language": "JavaScript",
-      "topics": [
-        "browser-game",
-        "game",
-        "isometric",
-        "threejs"
-      ],
-      "category": "Apps",
-      "status": "Live",
-      "stars": 0,
-      "github": "https://github.com/DataKnifeAI/dont-ship",
-      "gitlab": null,
-      "homepage": "https://ds.dataknife.ai/",
-      "updated": "2026-10-31"
-    },
-    {
-      "name": "gitops-dev",
-      "description": "Development tools deployed to prd-apps Kubernetes cluster via GitOps",
-      "language": "",
-      "topics": [
-        "coder",
-        "fleet",
-        "gitops",
-        "helm",
-        "infrastructure",
-        "kubernetes"
-      ],
-      "category": "Platform",
-      "status": null,
-      "stars": 0,
-      "github": "https://github.com/DataKnifeAI/gitops-dev",
-      "gitlab": null,
-      "homepage": null,
-      "updated": "2026-10-28"
-    },
     {
       "name": "high-command-ui",
       "description": "Strategic web-based UI for the High Command MCP Server. Interactive chat interface for real-time campaign management and data visualization.",
@@ -240,52 +25,327 @@
       "github": "https://github.com/DataKnifeAI/high-command-ui",
       "gitlab": "https://gitlab.com/dk-raas/dkai/high-command/high-command-ui",
       "homepage": "https://hc.dataknife.ai/",
-      "updated": "2026-10-27"
+      "updated": "2026-12-21"
     },
     {
-      "name": "emberrom",
-      "description": "EmberROM: process and tooling to port vendor laptop BIOS to open firmware; first target Razer Blade Stealth Late 2019 (RZ09-03101)",
+      "name": "unifi-protect-mcp",
+      "description": "MCP server for UniFi Protect surveillance - cameras, sensors, lights, and security monitoring",
+      "language": "Go",
+      "topics": [
+        "ai",
+        "automation",
+        "go",
+        "mcp",
+        "security",
+        "surveillance",
+        "unifi"
+      ],
+      "category": "MCP",
+      "status": null,
+      "stars": 0,
+      "github": "https://github.com/DataKnifeAI/unifi-protect-mcp",
+      "gitlab": "https://gitlab.com/dk-raas/dkai/mcp-servers/unifi-protect-mcp",
+      "homepage": null,
+      "updated": "2026-12-21"
+    },
+    {
+      "name": "proxmox-ve-mcp",
+      "description": "Model Context Protocol (MCP) server for Proxmox Virtual Environment infrastructure management. Control and monitor your Proxmox infrastructure through an AI-powered interface.",
+      "language": "Go",
+      "topics": [
+        "ai",
+        "automation",
+        "go",
+        "infrastructure",
+        "mcp",
+        "proxmox",
+        "virtualization"
+      ],
+      "category": "MCP",
+      "status": null,
+      "stars": 0,
+      "github": "https://github.com/DataKnifeAI/proxmox-ve-mcp",
+      "gitlab": "https://gitlab.com/dk-raas/dkai/mcp-servers/proxmox-ve-mcp",
+      "homepage": null,
+      "updated": "2026-12-21"
+    },
+    {
+      "name": "unifi-manager-mcp",
+      "description": "UniFi Site Manager API MCP Server - A Model Context Protocol server for managing UniFi infrastructure at scale",
+      "language": "Go",
+      "topics": [
+        "ai",
+        "automation",
+        "go",
+        "infrastructure",
+        "mcp",
+        "networking",
+        "unifi"
+      ],
+      "category": "MCP",
+      "status": null,
+      "stars": 0,
+      "github": "https://github.com/DataKnifeAI/unifi-manager-mcp",
+      "gitlab": "https://gitlab.com/dk-raas/dkai/mcp-servers/unifi-manager-mcp",
+      "homepage": null,
+      "updated": "2026-12-21"
+    },
+    {
+      "name": "bolster",
+      "description": "Bolster: fasten agents into the cluster — Rust k8s control plane (classes, sandboxes, on-demand workers)",
+      "language": "Rust",
+      "topics": [
+        "agents",
+        "ai",
+        "control-plane",
+        "dataknife",
+        "hermes",
+        "kubernetes",
+        "llm",
+        "operator",
+        "rust",
+        "tang"
+      ],
+      "category": "Agents",
+      "status": "Active",
+      "stars": 1,
+      "github": "https://github.com/DataKnifeAI/bolster",
+      "gitlab": "https://gitlab.com/dk-raas/dkai/agents/bolster",
+      "homepage": null,
+      "updated": "2026-12-21"
+    },
+    {
+      "name": "nojutsu",
+      "description": "Nojutsu: household home center for projects, goals, and family tools. DockFire is the sister services site.",
+      "language": "CSS",
+      "topics": [
+        "dashboard",
+        "family",
+        "homelab",
+        "household",
+        "pwa"
+      ],
+      "category": "Apps",
+      "status": "Active",
+      "stars": 0,
+      "github": "https://github.com/DataKnifeAI/nojutsu",
+      "gitlab": "https://gitlab.com/dk-raas/dkai/tools/nojutsu",
+      "homepage": null,
+      "updated": "2026-12-21"
+    },
+    {
+      "name": "sayagaki",
+      "description": "Sayagaki: the written appraisal (fleet review engine with open-weight models.)",
       "language": "Python",
       "topics": [
-        "bios",
-        "cachyos",
-        "coreboot",
-        "emberrom",
-        "firmware",
-        "ice-lake",
-        "linux",
-        "open-firmware",
-        "razer",
-        "uefi"
+        "agents",
+        "code-review",
+        "github",
+        "kubernetes",
+        "kubernetes-operator",
+        "llm",
+        "mcp",
+        "openrouter",
+        "python",
+        "rust",
+        "verification"
       ],
-      "category": "Platform",
-      "status": null,
+      "category": "Agents",
+      "status": "Active",
       "stars": 0,
-      "github": "https://github.com/DataKnifeAI/emberrom",
-      "gitlab": null,
+      "github": "https://github.com/DataKnifeAI/sayagaki",
+      "gitlab": "https://gitlab.com/dk-raas/dkai/agents/sayagaki",
       "homepage": null,
-      "updated": "2026-10-21"
+      "updated": "2026-12-21"
     },
     {
-      "name": "gitops-tools",
-      "description": "GitOps repository for deploying managed Kubernetes tools (Harbor, etc.) to nprd-apps cluster",
-      "language": "Shell",
+      "name": "high-command-api",
+      "description": "Real-time Hell Divers 2 game data scraper API built with FastAPI. Provides war status, planet tracking, statistics, campaigns, and more with automatic background collection and interactive documentation.",
+      "language": "Python",
       "topics": [
-        "fleet",
-        "gitops",
-        "harbor",
-        "helm",
-        "infrastructure",
+        "api",
+        "fastapi",
+        "game-data",
+        "helldivers-2",
+        "python",
+        "scraping"
+      ],
+      "category": "Apps",
+      "status": null,
+      "stars": 1,
+      "github": "https://github.com/DataKnifeAI/high-command-api",
+      "gitlab": "https://gitlab.com/dk-raas/dkai/high-command/high-command-api",
+      "homepage": null,
+      "updated": "2026-12-20"
+    },
+    {
+      "name": "coder-templates",
+      "description": "Custom Coder workspace templates",
+      "language": "HCL",
+      "topics": [
+        "coder",
+        "cursor",
+        "development-environment",
         "kubernetes",
-        "rancher"
+        "templates",
+        "terraform"
       ],
       "category": "Platform",
       "status": null,
       "stars": 0,
-      "github": "https://github.com/DataKnifeAI/gitops-tools",
-      "gitlab": "https://gitlab.com/dk-raas/dkai/devops/gitops-tools",
+      "github": "https://github.com/DataKnifeAI/coder-templates",
+      "gitlab": "https://gitlab.com/dk-raas/dkai/devops/coder-templates",
       "homepage": null,
-      "updated": "2026-10-13"
+      "updated": "2026-12-20"
+    },
+    {
+      "name": "freya-web",
+      "description": "Freya Studio UI: Vite/React frontend for freya-api",
+      "language": "JavaScript",
+      "topics": [
+        "agentic",
+        "ai",
+        "freya",
+        "image-generation",
+        "openrouter"
+      ],
+      "category": "Apps",
+      "status": "Active",
+      "stars": 0,
+      "github": "https://github.com/DataKnifeAI/freya-web",
+      "gitlab": "https://gitlab.com/dk-raas/dkai/freya/freya-web",
+      "homepage": null,
+      "updated": "2026-12-20"
+    },
+    {
+      "name": "freya-worker",
+      "description": "Freya diffusion worker: GPU image/video generation engine for freya-api",
+      "language": "Rust",
+      "topics": [
+        "ai",
+        "civitai",
+        "freya",
+        "gpu",
+        "image-generation",
+        "lora",
+        "rust",
+        "stable-diffusion",
+        "vllm"
+      ],
+      "category": "Apps",
+      "status": null,
+      "stars": 0,
+      "github": "https://github.com/DataKnifeAI/freya-worker",
+      "gitlab": "https://gitlab.com/dk-raas/dkai/freya/freya-worker",
+      "homepage": null,
+      "updated": "2026-12-20"
+    },
+    {
+      "name": "sunobe",
+      "description": "Sunobe: the drawn-out bar (shared lint, test, review, publish, and deploy)",
+      "language": "Python",
+      "topics": [
+        "ci",
+        "gitlab",
+        "gitops"
+      ],
+      "category": "Platform",
+      "status": "Active",
+      "stars": 0,
+      "github": "https://github.com/DataKnifeAI/sunobe",
+      "gitlab": "https://gitlab.com/dk-raas/dkai/devops/sunobe",
+      "homepage": null,
+      "updated": "2026-12-20"
+    },
+    {
+      "name": "deckprism",
+      "description": "Deckprism: glass in the deck that lights the hold without opening it (household read-only bank window for local apps.)",
+      "language": "Python",
+      "topics": [
+        "household",
+        "mcp",
+        "privacy",
+        "python",
+        "simplefin"
+      ],
+      "category": "MCP",
+      "status": null,
+      "stars": 0,
+      "github": "https://github.com/DataKnifeAI/deckprism",
+      "gitlab": "https://gitlab.com/dk-raas/dkai/tools/deckprism",
+      "homepage": null,
+      "updated": "2026-12-20"
+    },
+    {
+      "name": "harlond",
+      "description": "Harlond: the havens / quays (household I/O around Hermes (room ears, UniFi mouth).)",
+      "language": "Python",
+      "topics": [
+        "hermes",
+        "household",
+        "mcp",
+        "voice"
+      ],
+      "category": "Platform",
+      "status": null,
+      "stars": 0,
+      "github": "https://github.com/DataKnifeAI/harlond",
+      "gitlab": null,
+      "homepage": null,
+      "updated": "2026-12-20"
+    },
+    {
+      "name": "nojutsu-mcp",
+      "description": "Hermes MCP for Nojutsu: post bill identities (no amounts).",
+      "language": "Python",
+      "topics": [],
+      "category": "MCP",
+      "status": null,
+      "stars": 0,
+      "github": "https://github.com/DataKnifeAI/nojutsu-mcp",
+      "gitlab": null,
+      "homepage": null,
+      "updated": "2026-12-20"
+    },
+    {
+      "name": "high-command-mcp",
+      "description": "Python MCP Server for High-Command API integration - Real-time Helldivers 2 game data access",
+      "language": "Python",
+      "topics": [
+        "ai",
+        "game-data",
+        "helldivers-2",
+        "mcp",
+        "python"
+      ],
+      "category": "MCP",
+      "status": null,
+      "stars": 1,
+      "github": "https://github.com/DataKnifeAI/high-command-mcp",
+      "gitlab": "https://gitlab.com/dk-raas/dkai/mcp-servers/high-command-mcp",
+      "homepage": null,
+      "updated": "2026-12-19"
+    },
+    {
+      "name": "unifi-network-mcp",
+      "description": "MCP server for UniFi Network management - network devices, WiFi, and firewall management",
+      "language": "Go",
+      "topics": [
+        "ai",
+        "automation",
+        "go",
+        "mcp",
+        "networking",
+        "unifi",
+        "wifi"
+      ],
+      "category": "MCP",
+      "status": null,
+      "stars": 1,
+      "github": "https://github.com/DataKnifeAI/unifi-network-mcp",
+      "gitlab": "https://gitlab.com/dk-raas/dkai/mcp-servers/unifi-network-mcp",
+      "homepage": null,
+      "updated": "2026-12-19"
     },
     {
       "name": "rancher-deploy",
@@ -306,7 +366,7 @@
       "github": "https://github.com/DataKnifeAI/rancher-deploy",
       "gitlab": "https://gitlab.com/dk-raas/dkai/devops/rancher-deploy",
       "homepage": null,
-      "updated": "2026-10-06"
+      "updated": "2026-12-19"
     },
     {
       "name": "gitops-mcp",
@@ -326,7 +386,69 @@
       "github": "https://github.com/DataKnifeAI/gitops-mcp",
       "gitlab": "https://gitlab.com/dk-raas/dkai/devops/gitops-mcp",
       "homepage": null,
-      "updated": "2026-10-06"
+      "updated": "2026-12-19"
+    },
+    {
+      "name": "gitops-tools",
+      "description": "GitOps repository for deploying managed Kubernetes tools (Harbor, etc.) to nprd-apps cluster",
+      "language": "Shell",
+      "topics": [
+        "fleet",
+        "gitops",
+        "harbor",
+        "helm",
+        "infrastructure",
+        "kubernetes",
+        "rancher"
+      ],
+      "category": "Platform",
+      "status": null,
+      "stars": 0,
+      "github": "https://github.com/DataKnifeAI/gitops-tools",
+      "gitlab": "https://gitlab.com/dk-raas/dkai/devops/gitops-tools",
+      "homepage": null,
+      "updated": "2026-12-19"
+    },
+    {
+      "name": "rancher-manager-mcp",
+      "description": "MCP Server for Rancher Manager API with stdio and HTTP transport support",
+      "language": "Go",
+      "topics": [
+        "ai",
+        "automation",
+        "go",
+        "infrastructure",
+        "kubernetes",
+        "mcp",
+        "rancher"
+      ],
+      "category": "MCP",
+      "status": null,
+      "stars": 0,
+      "github": "https://github.com/DataKnifeAI/rancher-manager-mcp",
+      "gitlab": "https://gitlab.com/dk-raas/dkai/mcp-servers/rancher-manager-mcp",
+      "homepage": null,
+      "updated": "2026-12-19"
+    },
+    {
+      "name": "gitops-fleet",
+      "description": "Manages GitOps repository connections to Rancher",
+      "language": "",
+      "topics": [
+        "automation",
+        "fleet",
+        "gitops",
+        "infrastructure",
+        "kubernetes",
+        "rancher"
+      ],
+      "category": "Platform",
+      "status": null,
+      "stars": 0,
+      "github": "https://github.com/DataKnifeAI/gitops-fleet",
+      "gitlab": null,
+      "homepage": null,
+      "updated": "2026-12-19"
     },
     {
       "name": "gitops-core",
@@ -345,9 +467,111 @@
       "status": null,
       "stars": 0,
       "github": "https://github.com/DataKnifeAI/gitops-core",
-      "gitlab": "https://gitlab.com/dk-raas/dkai/devops/gitops-core",
+      "gitlab": null,
       "homepage": null,
-      "updated": "2026-10-04"
+      "updated": "2026-12-19"
+    },
+    {
+      "name": "gitops-dev",
+      "description": "Development tools deployed to prd-apps Kubernetes cluster via GitOps",
+      "language": "",
+      "topics": [
+        "coder",
+        "fleet",
+        "gitops",
+        "helm",
+        "infrastructure",
+        "kubernetes"
+      ],
+      "category": "Platform",
+      "status": null,
+      "stars": 0,
+      "github": "https://github.com/DataKnifeAI/gitops-dev",
+      "gitlab": null,
+      "homepage": null,
+      "updated": "2026-12-19"
+    },
+    {
+      "name": "agent-skills",
+      "description": "Shared Cursor/agent skills for DataKnifeAI projects",
+      "language": "Shell",
+      "topics": [
+        "agents",
+        "ai",
+        "automation",
+        "cursor",
+        "skills"
+      ],
+      "category": "Agents",
+      "status": null,
+      "stars": 0,
+      "github": "https://github.com/DataKnifeAI/agent-skills",
+      "gitlab": null,
+      "homepage": null,
+      "updated": "2026-12-19"
+    },
+    {
+      "name": "agent-workspace",
+      "description": "Starting workspace repository for Cursor Cloud Agents (managed and self-hosted pools)",
+      "language": "Shell",
+      "topics": [
+        "agents",
+        "ai",
+        "automation",
+        "cloud-agents",
+        "cursor",
+        "workspace"
+      ],
+      "category": "Agents",
+      "status": null,
+      "stars": 0,
+      "github": "https://github.com/DataKnifeAI/agent-workspace",
+      "gitlab": null,
+      "homepage": null,
+      "updated": "2026-12-19"
+    },
+    {
+      "name": "billet",
+      "description": "Billet: local inference stock for the Tang fleet — Hermes Agent + vLLM on your GPU",
+      "language": "Shell",
+      "topics": [
+        "agents",
+        "ai",
+        "dataknife",
+        "hermes",
+        "llm",
+        "local-llm",
+        "shell",
+        "tang",
+        "vllm"
+      ],
+      "category": "Agents",
+      "status": "Active",
+      "stars": 0,
+      "github": "https://github.com/DataKnifeAI/billet",
+      "gitlab": null,
+      "homepage": "https://dataknifeai.github.io/billet/",
+      "updated": "2026-12-19"
+    },
+    {
+      "name": "windrose-operator",
+      "description": "Kubernetes operator for Windrose dedicated game servers using the official Linux Docker image (windroseserver/windroseserver)",
+      "language": "Go",
+      "topics": [
+        "envoy-gateway",
+        "gameserver",
+        "go",
+        "kubernetes",
+        "operator",
+        "windrose"
+      ],
+      "category": "Apps",
+      "status": null,
+      "stars": 0,
+      "github": "https://github.com/DataKnifeAI/windrose-operator",
+      "gitlab": null,
+      "homepage": null,
+      "updated": "2026-12-19"
     },
     {
       "name": "palworld-operator",
@@ -367,26 +591,73 @@
       "github": "https://github.com/DataKnifeAI/palworld-operator",
       "gitlab": null,
       "homepage": "https://dataknifeai.github.io/palworld-operator/",
-      "updated": "2026-10-04"
+      "updated": "2026-12-19"
     },
     {
-      "name": "agent-hub",
-      "description": "Front door for DataKnifeAI agent tooling: install skills, plugins, and editor extensions into the tool you use.",
-      "language": "JavaScript",
+      "name": "hamon",
+      "description": "Hamon: observe the temper line — agent status board (k8s · Cursor/Hermes · issue backlog)",
+      "language": "HTML",
       "topics": [
-        "agent-plugins",
-        "agent-skills",
         "agents",
-        "developer-tools",
-        "mcp"
+        "ai",
+        "cursor",
+        "dashboard",
+        "hermes",
+        "kubernetes",
+        "monitoring",
+        "observe",
+        "tang"
       ],
       "category": "Agents",
-      "status": "Live",
+      "status": null,
       "stars": 0,
-      "github": "https://github.com/DataKnifeAI/agent-hub",
+      "github": "https://github.com/DataKnifeAI/hamon",
       "gitlab": null,
-      "homepage": "https://dataknifeai.github.io/agent-hub/",
-      "updated": "2026-09-30"
+      "homepage": null,
+      "updated": "2026-12-19"
+    },
+    {
+      "name": "ripknife",
+      "description": "Rip Blu-ray and DVD from a slot drive into a media library.",
+      "language": "Python",
+      "topics": [
+        "bluray",
+        "disc-ripper",
+        "dvd",
+        "makemkv",
+        "media-library",
+        "optical-disc",
+        "plex",
+        "python"
+      ],
+      "category": "Platform",
+      "status": null,
+      "stars": 0,
+      "github": "https://github.com/DataKnifeAI/ripknife",
+      "gitlab": null,
+      "homepage": null,
+      "updated": "2026-12-19"
+    },
+    {
+      "name": "inferge",
+      "description": "Inferge: inference forged — RSI plane with work board, OpenRouter triage, and warm workers for the DataKnifeAI fleet.",
+      "language": "Python",
+      "topics": [
+        "agents",
+        "automation",
+        "control-plane",
+        "github",
+        "gitlab",
+        "openai",
+        "rsi"
+      ],
+      "category": "Agents",
+      "status": "Active",
+      "stars": 0,
+      "github": "https://github.com/DataKnifeAI/inferge",
+      "gitlab": null,
+      "homepage": null,
+      "updated": "2026-12-19"
     },
     {
       "name": "timesplice",
@@ -410,233 +681,213 @@
       "github": "https://github.com/DataKnifeAI/timesplice",
       "gitlab": null,
       "homepage": "https://www.timesplittersrewind.com/",
-      "updated": "2026-09-19"
+      "updated": "2026-12-19"
     },
     {
-      "name": "coder-templates",
-      "description": "Custom Coder workspace templates",
-      "language": "HCL",
+      "name": "agent-hub",
+      "description": "Front door for DataKnifeAI agent tooling: install skills, plugins, and editor extensions into the tool you use.",
+      "language": "JavaScript",
       "topics": [
-        "coder",
-        "cursor",
-        "development-environment",
-        "kubernetes",
-        "templates",
-        "terraform"
+        "agent-plugins",
+        "agent-skills",
+        "agents",
+        "developer-tools",
+        "mcp"
+      ],
+      "category": "Agents",
+      "status": "Live",
+      "stars": 0,
+      "github": "https://github.com/DataKnifeAI/agent-hub",
+      "gitlab": null,
+      "homepage": "https://dataknifeai.github.io/agent-hub/",
+      "updated": "2026-12-19"
+    },
+    {
+      "name": "pulseblade",
+      "description": "Pulseblade: agent-first infrastructure monitor. MCP-native telemetry, change checkpoints, and gated remediation for hosts, containers, and clusters.",
+      "language": "Rust",
+      "topics": [
+        "agents",
+        "aiops",
+        "mcp",
+        "monitoring",
+        "observability",
+        "rust",
+        "self-hosted"
+      ],
+      "category": "Platform",
+      "status": "Active",
+      "stars": 0,
+      "github": "https://github.com/DataKnifeAI/pulseblade",
+      "gitlab": "https://gitlab.com/dk-raas/dkai/tools/pulseblade",
+      "homepage": null,
+      "updated": "2026-12-19"
+    },
+    {
+      "name": "emberrom",
+      "description": "EmberROM: process and tooling to port vendor laptop BIOS to open firmware; first target Razer Blade Stealth Late 2019 (RZ09-03101)",
+      "language": "Python",
+      "topics": [
+        "bios",
+        "cachyos",
+        "coreboot",
+        "emberrom",
+        "firmware",
+        "ice-lake",
+        "linux",
+        "open-firmware",
+        "razer",
+        "uefi"
       ],
       "category": "Platform",
       "status": null,
       "stars": 0,
-      "github": "https://github.com/DataKnifeAI/coder-templates",
-      "gitlab": "https://gitlab.com/dk-raas/dkai/devops/coder-templates",
+      "github": "https://github.com/DataKnifeAI/emberrom",
+      "gitlab": null,
       "homepage": null,
-      "updated": "2026-08-18"
+      "updated": "2026-12-19"
     },
     {
-      "name": "high-command-api",
-      "description": "Real-time Hell Divers 2 game data scraper API built with FastAPI. Provides war status, planet tracking, statistics, campaigns, and more with automatic background collection and interactive documentation.",
-      "language": "Python",
+      "name": "stoat-operator",
+      "description": "Kubernetes operator for Stoat self-hosted chat instances (umbrella CR for the stoatchat/self-hosted stack)",
+      "language": "Go",
       "topics": [
-        "api",
-        "fastapi",
-        "game-data",
-        "helldivers-2",
-        "python",
-        "scraping"
+        "chat",
+        "go",
+        "kubernetes",
+        "operator",
+        "self-hosted",
+        "stoat"
       ],
       "category": "Apps",
       "status": null,
-      "stars": 1,
-      "github": "https://github.com/DataKnifeAI/high-command-api",
-      "gitlab": "https://gitlab.com/dk-raas/dkai/high-command/high-command-api",
-      "homepage": null,
-      "updated": "2026-08-02"
-    },
-    {
-      "name": "unifi-network-mcp",
-      "description": "MCP server for UniFi Network management - network devices, WiFi, and firewall management",
-      "language": "Go",
-      "topics": [
-        "ai",
-        "automation",
-        "go",
-        "mcp",
-        "networking",
-        "unifi",
-        "wifi"
-      ],
-      "category": "MCP",
-      "status": null,
-      "stars": 1,
-      "github": "https://github.com/DataKnifeAI/unifi-network-mcp",
-      "gitlab": "https://gitlab.com/dk-raas/dkai/mcp-servers/unifi-network-mcp",
-      "homepage": null,
-      "updated": "2026-08-02"
-    },
-    {
-      "name": "unifi-protect-mcp",
-      "description": "MCP server for UniFi Protect surveillance - cameras, sensors, lights, and security monitoring",
-      "language": "Go",
-      "topics": [
-        "ai",
-        "automation",
-        "go",
-        "mcp",
-        "security",
-        "surveillance",
-        "unifi"
-      ],
-      "category": "MCP",
-      "status": null,
       "stars": 0,
-      "github": "https://github.com/DataKnifeAI/unifi-protect-mcp",
-      "gitlab": "https://gitlab.com/dk-raas/dkai/mcp-servers/unifi-protect-mcp",
-      "homepage": null,
-      "updated": "2026-08-02"
-    },
-    {
-      "name": "proxmox-ve-mcp",
-      "description": "Model Context Protocol (MCP) server for Proxmox Virtual Environment infrastructure management. Control and monitor your Proxmox infrastructure through an AI-powered interface.",
-      "language": "Go",
-      "topics": [
-        "ai",
-        "automation",
-        "go",
-        "infrastructure",
-        "mcp",
-        "proxmox",
-        "virtualization"
-      ],
-      "category": "MCP",
-      "status": null,
-      "stars": 0,
-      "github": "https://github.com/DataKnifeAI/proxmox-ve-mcp",
-      "gitlab": "https://gitlab.com/dk-raas/dkai/mcp-servers/proxmox-ve-mcp",
-      "homepage": null,
-      "updated": "2026-08-02"
-    },
-    {
-      "name": "unifi-manager-mcp",
-      "description": "UniFi Site Manager API MCP Server - A Model Context Protocol server for managing UniFi infrastructure at scale",
-      "language": "Go",
-      "topics": [
-        "ai",
-        "automation",
-        "go",
-        "infrastructure",
-        "mcp",
-        "networking",
-        "unifi"
-      ],
-      "category": "MCP",
-      "status": null,
-      "stars": 0,
-      "github": "https://github.com/DataKnifeAI/unifi-manager-mcp",
-      "gitlab": "https://gitlab.com/dk-raas/dkai/mcp-servers/unifi-manager-mcp",
-      "homepage": null,
-      "updated": "2026-08-02"
-    },
-    {
-      "name": "agent-skills",
-      "description": "Shared Cursor/agent skills for DataKnifeAI projects",
-      "language": "Shell",
-      "topics": [
-        "agents",
-        "ai",
-        "automation",
-        "cursor",
-        "skills"
-      ],
-      "category": "Agents",
-      "status": null,
-      "stars": 0,
-      "github": "https://github.com/DataKnifeAI/agent-skills",
+      "github": "https://github.com/DataKnifeAI/stoat-operator",
       "gitlab": null,
       "homepage": null,
-      "updated": "2026-08-02"
+      "updated": "2026-12-19"
     },
     {
-      "name": "agent-workspace",
-      "description": "Starting workspace repository for Cursor Cloud Agents (managed and self-hosted pools)",
-      "language": "Shell",
+      "name": "dont-ship",
+      "description": "D.O.N.T. Ship: Definitely Not On Time. Delivering Outcomes, Not Timelines.",
+      "language": "JavaScript",
       "topics": [
-        "agents",
-        "ai",
-        "automation",
-        "cloud-agents",
-        "cursor",
-        "workspace"
+        "browser-game",
+        "game",
+        "isometric",
+        "threejs"
       ],
-      "category": "Agents",
-      "status": null,
+      "category": "Apps",
+      "status": "Live",
       "stars": 0,
-      "github": "https://github.com/DataKnifeAI/agent-workspace",
+      "github": "https://github.com/DataKnifeAI/dont-ship",
       "gitlab": null,
-      "homepage": null,
-      "updated": "2026-08-02"
+      "homepage": "https://ds.dataknife.ai/",
+      "updated": "2026-12-19"
     },
     {
-      "name": "high-command-mcp",
-      "description": "Python MCP Server for High-Command API integration - Real-time Helldivers 2 game data access",
-      "language": "Python",
+      "name": "dockfire",
+      "description": "Dockfire: homelab health overview with deep links into admin pages",
+      "language": "JavaScript",
       "topics": [
-        "ai",
-        "game-data",
-        "helldivers-2",
-        "mcp",
-        "python"
-      ],
-      "category": "MCP",
-      "status": null,
-      "stars": 1,
-      "github": "https://github.com/DataKnifeAI/high-command-mcp",
-      "gitlab": "https://gitlab.com/dk-raas/dkai/mcp-servers/high-command-mcp",
-      "homepage": null,
-      "updated": "2026-08-01"
-    },
-    {
-      "name": "rancher-manager-mcp",
-      "description": "MCP Server for Rancher Manager API with stdio and HTTP transport support",
-      "language": "Go",
-      "topics": [
-        "ai",
-        "automation",
-        "go",
-        "infrastructure",
-        "kubernetes",
-        "mcp",
-        "rancher"
-      ],
-      "category": "MCP",
-      "status": null,
-      "stars": 0,
-      "github": "https://github.com/DataKnifeAI/rancher-manager-mcp",
-      "gitlab": "https://gitlab.com/dk-raas/dkai/mcp-servers/rancher-manager-mcp",
-      "homepage": null,
-      "updated": "2026-08-01"
-    },
-    {
-      "name": "github-workflows",
-      "description": "Reusable GitHub Actions workflows for DataKnife repositories",
-      "language": "",
-      "topics": [
-        "automation",
-        "ci-cd",
-        "devops",
-        "github-actions",
-        "reusable-workflows"
+        "dashboard",
+        "docker",
+        "health",
+        "homelab",
+        "monitoring"
       ],
       "category": "Platform",
-      "status": null,
+      "status": "Active",
       "stars": 0,
-      "github": "https://github.com/DataKnifeAI/github-workflows",
-      "gitlab": null,
+      "github": "https://github.com/DataKnifeAI/dockfire",
+      "gitlab": "https://gitlab.com/dk-raas/dkai/tools/dockfire",
       "homepage": null,
-      "updated": "2026-08-01"
+      "updated": "2026-12-19"
     },
     {
-      "name": "windrose-operator",
-      "description": "Kubernetes operator for Windrose dedicated game servers using the official Linux Docker image (windroseserver/windroseserver)",
+      "name": "tang",
+      "description": "Tang: the structural spine (verify-first agent foundations for the DataKnifeAI fleet)",
+      "language": "Shell",
+      "topics": [
+        "agents",
+        "cursor",
+        "developer-tools",
+        "inferge",
+        "lint",
+        "tang",
+        "verification"
+      ],
+      "category": "Agents",
+      "status": null,
+      "stars": 0,
+      "github": "https://github.com/DataKnifeAI/tang",
+      "gitlab": null,
+      "homepage": "https://github.com/DataKnifeAI/tang",
+      "updated": "2026-12-19"
+    },
+    {
+      "name": "dragonwilds-operator",
+      "description": "Kubernetes operator for RuneScape: Dragonwilds dedicated servers",
+      "language": "Go",
+      "topics": [
+        "dragonwilds",
+        "gameserver",
+        "go",
+        "kubernetes",
+        "operator",
+        "runescape"
+      ],
+      "category": "Apps",
+      "status": null,
+      "stars": 0,
+      "github": "https://github.com/DataKnifeAI/dragonwilds-operator",
+      "gitlab": null,
+      "homepage": "https://dataknifeai.github.io/dragonwilds-operator/",
+      "updated": "2026-12-19"
+    },
+    {
+      "name": "bedrock-operator",
+      "description": "Kubernetes operator for Minecraft Bedrock Dedicated Server",
+      "language": "Go",
+      "topics": [
+        "bedrock",
+        "gameserver",
+        "go",
+        "kubernetes",
+        "minecraft",
+        "operator"
+      ],
+      "category": "Apps",
+      "status": null,
+      "stars": 0,
+      "github": "https://github.com/DataKnifeAI/bedrock-operator",
+      "gitlab": null,
+      "homepage": "https://dataknifeai.github.io/bedrock-operator/",
+      "updated": "2026-12-19"
+    },
+    {
+      "name": "terraria-operator",
+      "description": "Kubernetes operator for Terraria dedicated servers (TShock)",
+      "language": "Go",
+      "topics": [
+        "gameserver",
+        "go",
+        "kubernetes",
+        "operator",
+        "terraria",
+        "tshock"
+      ],
+      "category": "Apps",
+      "status": null,
+      "stars": 0,
+      "github": "https://github.com/DataKnifeAI/terraria-operator",
+      "gitlab": null,
+      "homepage": null,
+      "updated": "2026-12-19"
+    },
+    {
+      "name": "satisfactory-operator",
+      "description": "Kubernetes operator for Satisfactory dedicated servers (robtme image, Envoy/LB pattern)",
       "language": "Go",
       "topics": [
         "envoy-gateway",
@@ -644,49 +895,95 @@
         "go",
         "kubernetes",
         "operator",
-        "windrose"
+        "satisfactory"
       ],
       "category": "Apps",
       "status": null,
       "stars": 0,
-      "github": "https://github.com/DataKnifeAI/windrose-operator",
+      "github": "https://github.com/DataKnifeAI/satisfactory-operator",
       "gitlab": null,
       "homepage": null,
-      "updated": "2026-08-01"
+      "updated": "2026-12-19"
     },
     {
-      "name": "ck-scenarios",
-      "description": "A collection of hands-on scenarios and practice exercises to prepare for the Certified Kubernetes Administrator (CKA) and Certified Kubernetes Application Developer (CKAD) exams.",
-      "language": "",
-      "topics": [],
+      "name": "stoat-admin",
+      "description": "Self-hosted Stoat admin panel (Authentik SSO + Mongo) for stoat-operator",
+      "language": "TypeScript",
+      "topics": [
+        "admin",
+        "authentik",
+        "self-hosted",
+        "sso",
+        "stoat"
+      ],
       "category": "Platform",
       "status": null,
       "stars": 0,
-      "github": null,
-      "gitlab": "https://gitlab.com/dk-raas/dkai/devops/ck-scenarios",
+      "github": "https://github.com/DataKnifeAI/stoat-admin",
+      "gitlab": null,
       "homepage": null,
-      "updated": "2026-06-03"
+      "updated": "2026-12-19"
     },
     {
-      "name": "freya",
-      "description": "Kubernetes-ready platform for ComfyUI & SwarmUI Stable Diffusion with GPU support. Built from source with custom Docker images.",
-      "language": "Shell",
+      "name": "freya-api",
+      "description": "Freya Studio API: HTTP /v1 backend and packs for Freya",
+      "language": "Rust",
       "topics": [
+        "agentic",
         "ai",
-        "comfyui",
-        "docker",
-        "gpu",
-        "kubernetes",
-        "ollama",
-        "stable-diffusion"
+        "freya",
+        "image-generation",
+        "lora",
+        "openrouter",
+        "rust"
       ],
       "category": "Apps",
       "status": null,
       "stars": 0,
-      "github": "https://github.com/DataKnifeAI/freya",
-      "gitlab": "https://gitlab.com/dk-raas/dkai/tools/freya",
+      "github": "https://github.com/DataKnifeAI/freya-api",
+      "gitlab": "https://gitlab.com/dk-raas/dkai/freya/freya-api",
       "homepage": null,
-      "updated": "2026-05-29"
+      "updated": "2026-12-19"
+    },
+    {
+      "name": "freya-mcp",
+      "description": "Freya MCP proxy: Streamable HTTP tools mirroring freya-api /v1",
+      "language": "Rust",
+      "topics": [
+        "agentic",
+        "ai",
+        "freya",
+        "mcp",
+        "openrouter"
+      ],
+      "category": "MCP",
+      "status": null,
+      "stars": 0,
+      "github": "https://github.com/DataKnifeAI/freya-mcp",
+      "gitlab": "https://gitlab.com/dk-raas/dkai/freya/freya-mcp",
+      "homepage": null,
+      "updated": "2026-12-19"
+    },
+    {
+      "name": "freya-operator",
+      "description": "Freya Kubernetes operator: CRDs and controllers for Freya Studio/Worker",
+      "language": "Rust",
+      "topics": [
+        "ai",
+        "freya",
+        "gpu",
+        "image-generation",
+        "kubernetes",
+        "kubernetes-operator",
+        "rust"
+      ],
+      "category": "Apps",
+      "status": null,
+      "stars": 0,
+      "github": "https://github.com/DataKnifeAI/freya-operator",
+      "gitlab": "https://gitlab.com/dk-raas/dkai/freya/freya-operator",
+      "homepage": null,
+      "updated": "2026-12-19"
     }
   ]
 }

@@ -22,7 +22,7 @@ OUT = ROOT / "projects.json"
 
 GITHUB_ORG = "DataKnifeAI"
 GITLAB_GROUP = "dk-raas/dkai"
-SKIP_NAMES = {".github", "gitlab-profile", "dataknife.ai"}
+SKIP_NAMES = {".github", "gitlab-profile", "dataknife.ai", "github-workflows"}
 
 CATEGORIES = {
     "bolster": "Agents",
@@ -49,9 +49,18 @@ CATEGORIES = {
     "gitops-core": "Platform",
     "gitops-dev": "Platform",
     "coder-templates": "Platform",
-    "github-workflows": "Platform",
     "ck-scenarios": "Platform",
+    "sunobe": "Platform",
+    "sayagaki": "Agents",
+    "nojutsu": "Apps",
+    "harlond": "Platform",
+    "deckprism": "MCP",
     "freya": "Apps",
+    "freya-web": "Apps",
+    "freya-api": "Apps",
+    "freya-worker": "Apps",
+    "freya-operator": "Apps",
+    "freya-mcp": "MCP",
     "windrose-operator": "Apps",
     "palworld-operator": "Apps",
     "stoat-operator": "Apps",
@@ -65,11 +74,15 @@ CATEGORIES = {
 CATEGORY_ORDER = ["Agents", "MCP", "Platform", "Apps"]
 
 STATUS = {
-    "bolster": "Design",
+    "bolster": "Active",
     "inferge": "Active",
     "dockfire": "Active",
     "billet": "Active",
     "pulseblade": "Active",
+    "sayagaki": "Active",
+    "sunobe": "Active",
+    "nojutsu": "Active",
+    "freya-web": "Active",
     "agent-hub": "Live",
     "palworld-operator": "Beta",
     "high-command-ui": "Live",
@@ -81,7 +94,6 @@ LIVE = {
     "dont-ship": "https://ds.dataknife.ai/",
     "agent-hub": "https://dataknifeai.github.io/agent-hub/",
     "billet": "https://dataknifeai.github.io/billet/",
-    "dockfire": "https://dockfire.dataknife.net/",
 }
 
 # GitHub about text is shorter, or site_text would rewrite the em dash.
@@ -173,6 +185,20 @@ def day(value: str | None) -> str | None:
     return value[:10] if value else None
 
 
+def public_homepage(url: str | None) -> str | None:
+    """Keep public product URLs; drop homelab hosts (*.dataknife.net)."""
+    if not url or not str(url).strip():
+        return None
+    raw = str(url).strip()
+    parsed = urllib.parse.urlparse(raw if "://" in raw else f"https://{raw}")
+    host = (parsed.hostname or "").lower()
+    if not host:
+        return None
+    if host == "dataknife.net" or host.endswith(".dataknife.net"):
+        return None
+    return raw
+
+
 def site_text(value: str) -> str:
     """Drop sentence dashes so catalog blurbs match the rest of the site."""
     value = value.replace(" \u2013 ", ", ")
@@ -242,7 +268,9 @@ def main() -> None:
                 "stars": repo.get("stargazers_count") or 0,
                 "github": repo["html_url"],
                 "gitlab": mirror["web_url"] if mirror else None,
-                "homepage": LIVE.get(name) or (repo.get("homepage") or "").strip() or None,
+                "homepage": public_homepage(
+                    LIVE.get(name) or (repo.get("homepage") or "").strip() or None
+                ),
                 "updated": day(repo.get("pushed_at")),
             }
         )
