@@ -20,4 +20,4 @@ jobs:
       python_version: "3.13"
       lint: false
       install: ":"
-      test_command: python3 -m unittest discover -s scripts -p 'test_*.py' -v
+      test_command: python3 -m unittest scripts.test_sync_catalog -v
