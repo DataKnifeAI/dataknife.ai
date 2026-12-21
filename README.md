@@ -22,7 +22,7 @@ Refresh locally:
 python3 scripts/sync_catalog.py
 ```
 
-Uses `GITHUB_TOKEN` if set, otherwise `gh auth token`. Categories, status labels, and live URLs are set at the top of the script.
+Uses `GITHUB_TOKEN` if set, otherwise `gh auth token`. Categories, status labels, and live URLs are set at the top of the script. Homelab hosts (`*.dataknife.net`) are omitted from catalog homepage links. `github-workflows` is omitted (catalog moved to sunobe).
 
 ## Preview
 

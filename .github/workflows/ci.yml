@@ -1,0 +1,23 @@
+---
+# Lint workflow YAML and run catalog unit tests. Pages deploy stays in pages.yml.
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  yaml:
+    uses: DataKnifeAI/sunobe/.github/workflows/yaml.yml@main
+
+  python:
+    uses: DataKnifeAI/sunobe/.github/workflows/python.yml@main
+    with:
+      python_version: "3.13"
+      lint: false
+      install: ":"
+      test_command: python3 -m unittest discover -s scripts -p 'test_*.py' -v
