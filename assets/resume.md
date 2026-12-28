@@ -18,7 +18,7 @@ Strong in infrastructure automation, performance characterization, root cause an
 
 ## Core Technical Skills
 
-**AI-Assisted Development:** Agents and MCP; Grok, OpenRouter, open-weight models (Qwen, GLM, DeepSeek)  
+**AI-Assisted Development:** Cursor, VS Code, Hermes Agent, MCP; Grok, OpenRouter, Anthropic, OpenAI, Google; open-weight models (Qwen, GLM, DeepSeek)  
 **AI/ML Infrastructure:** Freya Studio on Kubernetes / NVIDIA CUDA; GPU scheduling (nvidia.com/gpu), NVIDIA Device Plugin; PVC/CSI for model storage; Billet (local Hermes Agent + vLLM)  
 **Automation & Tools:** Ansible, Helm, Terraform, IaC, GitOps, Fleet  
 **Binary Storage:** Artifactory, Harbor, GitLab Packages  
