@@ -224,7 +224,13 @@ def catalog_description(name: str, raw: str) -> str:
 
 
 def gitlab_mirror(name: str, gitlab_by_name: dict[str, dict]) -> dict | None:
-    """Match the GitHub slug to a public GitLab project path (last segment)."""
+    """Attach a public GitLab URL only when the project slug equals GitHub.
+
+    Do not map inferge→slashbay, billet→coldberth, bolster→helmrail, or
+    hamon→fleetshade. Those GitLab slugs 404. Live Bolster is
+    dk-raas/dkai/agents/bolster (same last segment as GitHub). Inferge,
+    Billet, and Hamon have no public GitLab project; gitlab stays None.
+    """
     return gitlab_by_name.get(name)
 
 
