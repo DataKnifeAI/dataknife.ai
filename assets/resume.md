@@ -18,8 +18,8 @@ Strong in infrastructure automation, performance characterization, root cause an
 
 ## Core Technical Skills
 
-**AI-Assisted Development:** Hermes Agent for DataKnife product work; xAI Grok subscription, OpenRouter, Qwen 4; MCP servers  
-**AI/ML Infrastructure:** Freya Studio peels on Kubernetes / NVIDIA CUDA; GPU scheduling (nvidia.com/gpu), NVIDIA Device Plugin; PVC/CSI for model storage; Billet (Hermes Agent + vLLM)  
+**AI-Assisted Development:** Agents and MCP; Grok, OpenRouter, Qwen 4  
+**AI/ML Infrastructure:** Freya Studio on Kubernetes / NVIDIA CUDA; GPU scheduling (nvidia.com/gpu), NVIDIA Device Plugin; PVC/CSI for model storage; Billet (local Hermes Agent + vLLM)  
 **Automation & Tools:** Ansible, Helm, Terraform, IaC, GitOps, Fleet  
 **Binary Storage:** Artifactory, Harbor, GitLab Packages  
 **CI/CD & Version Control:** GitHub Actions (sunobe); GitLab Harbor publish and kubectl deploy  
@@ -70,7 +70,7 @@ Associate of Science, Computer & Electronics Engineering Technology | ITT Techni
 
 ## Interests
 
-Anime, gaming, and continuous learning. DataKnifeAI product work runs in Hermes Agent.
+Anime, gaming, and continuous learning. DataKnifeAI is AI work that stays operable.
 
 ## Portfolio
 
