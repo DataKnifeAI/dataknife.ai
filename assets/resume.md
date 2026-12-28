@@ -18,11 +18,11 @@ Strong in infrastructure automation, performance characterization, root cause an
 
 ## Core Technical Skills
 
-**AI-Assisted Development:** Cursor (IDE, CLI), GitHub Copilot (IDE, CLI); MCP servers  
-**AI/ML Infrastructure:** Freya: containerizing existing projects (Ollama, SwarmUI, ComfyUI) for Kubernetes on NVIDIA CUDA; GPU scheduling (nvidia.com/gpu), NVIDIA Device Plugin; PVC/CSI for model storage  
+**AI-Assisted Development:** Hermes Agent for DataKnife product work; xAI Grok subscription, OpenRouter, Qwen 4; MCP servers  
+**AI/ML Infrastructure:** Freya Studio peels on Kubernetes / NVIDIA CUDA; GPU scheduling (nvidia.com/gpu), NVIDIA Device Plugin; PVC/CSI for model storage; Billet (Hermes Agent + vLLM)  
 **Automation & Tools:** Ansible, Helm, Terraform, IaC, GitOps, Fleet  
 **Binary Storage:** Artifactory, Harbor, GitLab Packages  
-**CI/CD & Version Control:** GitLab CI (container image builds), GitHub Actions  
+**CI/CD & Version Control:** GitHub Actions (sunobe); GitLab Harbor publish and kubectl deploy  
 **Cloud & Virtualization:** Azure, Google Cloud, Proxmox VE, VMware, Hyper-V  
 **Collaboration:** JIRA, Confluence  
 **Infrastructure & Orchestration:** Kubernetes (RKE2, Rancher), Docker; operators (RabbitMQ, Redis, CloudNativePG / Postgres, MongoDB, GitHub ARC); DataDog on Kubernetes (company deployments)  
@@ -70,7 +70,7 @@ Associate of Science, Computer & Electronics Engineering Technology | ITT Techni
 
 ## Interests
 
-Anime, gaming, and continuous learning, currently using AI to solve problems via DataKnifeAI.
+Anime, gaming, and continuous learning. DataKnifeAI product work runs in Hermes Agent.
 
 ## Portfolio
 
