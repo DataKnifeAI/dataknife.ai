@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21",
+  "generated": "2026-12-28",
   "categories": [
     "Agents",
     "MCP",
@@ -7,6 +7,221 @@
     "Apps"
   ],
   "projects": [
+    {
+      "name": "freya-web",
+      "description": "Freya Studio UI: Vite/React frontend for freya-api",
+      "language": "JavaScript",
+      "topics": [
+        "agentic",
+        "ai",
+        "freya",
+        "image-generation",
+        "openrouter"
+      ],
+      "category": "Apps",
+      "status": "Active",
+      "stars": 0,
+      "github": "https://github.com/DataKnifeAI/freya-web",
+      "gitlab": "https://gitlab.com/dk-raas/dkai/freya/freya-web",
+      "homepage": null,
+      "updated": "2026-12-28"
+    },
+    {
+      "name": "freya-worker",
+      "description": "Freya diffusion worker: GPU image/video generation engine for freya-api",
+      "language": "Rust",
+      "topics": [
+        "ai",
+        "civitai",
+        "freya",
+        "gpu",
+        "image-generation",
+        "lora",
+        "rust",
+        "stable-diffusion",
+        "vllm"
+      ],
+      "category": "Apps",
+      "status": null,
+      "stars": 0,
+      "github": "https://github.com/DataKnifeAI/freya-worker",
+      "gitlab": "https://gitlab.com/dk-raas/dkai/freya/freya-worker",
+      "homepage": null,
+      "updated": "2026-12-28"
+    },
+    {
+      "name": "freya-api",
+      "description": "Freya Studio API: HTTP /v1 backend and packs for Freya",
+      "language": "Rust",
+      "topics": [
+        "agentic",
+        "ai",
+        "freya",
+        "image-generation",
+        "lora",
+        "openrouter",
+        "rust"
+      ],
+      "category": "Apps",
+      "status": null,
+      "stars": 0,
+      "github": "https://github.com/DataKnifeAI/freya-api",
+      "gitlab": "https://gitlab.com/dk-raas/dkai/freya/freya-api",
+      "homepage": null,
+      "updated": "2026-12-28"
+    },
+    {
+      "name": "billet",
+      "description": "Billet: local inference stock for the Tang fleet — Hermes Agent + vLLM on your GPU",
+      "language": "Shell",
+      "topics": [
+        "agents",
+        "ai",
+        "dataknife",
+        "hermes",
+        "llm",
+        "local-llm",
+        "shell",
+        "tang",
+        "vllm"
+      ],
+      "category": "Agents",
+      "status": "Active",
+      "stars": 0,
+      "github": "https://github.com/DataKnifeAI/billet",
+      "gitlab": null,
+      "homepage": "https://dataknifeai.github.io/billet/",
+      "updated": "2026-12-27"
+    },
+    {
+      "name": "ripknife",
+      "description": "Rip Blu-ray and DVD from a slot drive into a media library.",
+      "language": "Python",
+      "topics": [
+        "bluray",
+        "disc-ripper",
+        "dvd",
+        "makemkv",
+        "media-library",
+        "optical-disc",
+        "plex",
+        "python"
+      ],
+      "category": "Platform",
+      "status": "Active",
+      "stars": 0,
+      "github": "https://github.com/DataKnifeAI/ripknife",
+      "gitlab": null,
+      "homepage": null,
+      "updated": "2026-12-27"
+    },
+    {
+      "name": "nojutsu-mcp",
+      "description": "Hermes MCP for Nojutsu: post bill identities (no amounts).",
+      "language": "Python",
+      "topics": [],
+      "category": "MCP",
+      "status": "Active",
+      "stars": 0,
+      "github": "https://github.com/DataKnifeAI/nojutsu-mcp",
+      "gitlab": "https://gitlab.com/dk-raas/dkai/tools/nojutsu-mcp",
+      "homepage": null,
+      "updated": "2026-12-27"
+    },
+    {
+      "name": "agent-skills",
+      "description": "Shared Cursor/agent skills for DataKnifeAI projects",
+      "language": "Python",
+      "topics": [
+        "agents",
+        "ai",
+        "automation",
+        "cursor",
+        "skills"
+      ],
+      "category": "Agents",
+      "status": null,
+      "stars": 0,
+      "github": "https://github.com/DataKnifeAI/agent-skills",
+      "gitlab": null,
+      "homepage": null,
+      "updated": "2026-12-24"
+    },
+    {
+      "name": "bolster",
+      "description": "Bolster: fasten agents into the cluster — Rust k8s control plane (classes, sandboxes, on-demand workers)",
+      "language": "Rust",
+      "topics": [
+        "agents",
+        "ai",
+        "control-plane",
+        "dataknife",
+        "hermes",
+        "kubernetes",
+        "llm",
+        "operator",
+        "rust",
+        "tang"
+      ],
+      "category": "Agents",
+      "status": "Active",
+      "stars": 1,
+      "github": "https://github.com/DataKnifeAI/bolster",
+      "gitlab": "https://gitlab.com/dk-raas/dkai/agents/bolster",
+      "homepage": null,
+      "updated": "2026-12-24"
+    },
+    {
+      "name": "fumibashi",
+      "description": "Fumibashi: the letter-bridge — official Proton Mail Bridge in a container.",
+      "language": "Shell",
+      "topics": [],
+      "category": "Platform",
+      "status": "Active",
+      "stars": 0,
+      "github": "https://github.com/DataKnifeAI/fumibashi",
+      "gitlab": "https://gitlab.com/dk-raas/dkai/tools/fumibashi",
+      "homepage": null,
+      "updated": "2026-12-24"
+    },
+    {
+      "name": "gitops-tools",
+      "description": "GitOps repository for deploying managed Kubernetes tools (Harbor, etc.) to nprd-apps cluster",
+      "language": "Shell",
+      "topics": [
+        "fleet",
+        "gitops",
+        "harbor",
+        "helm",
+        "infrastructure",
+        "kubernetes",
+        "rancher"
+      ],
+      "category": "Platform",
+      "status": null,
+      "stars": 0,
+      "github": "https://github.com/DataKnifeAI/gitops-tools",
+      "gitlab": "https://gitlab.com/dk-raas/dkai/devops/gitops-tools",
+      "homepage": null,
+      "updated": "2026-12-23"
+    },
+    {
+      "name": "hadori",
+      "description": "Hadori: live UI/CLI sweep — daily user-side QA, not the Sayagaki review loop.",
+      "language": "TypeScript",
+      "topics": [
+        "playwright",
+        "qa",
+        "synthetic-monitoring"
+      ],
+      "category": "Platform",
+      "status": "Active",
+      "stars": 0,
+      "github": "https://github.com/DataKnifeAI/hadori",
+      "gitlab": null,
+      "homepage": null,
+      "updated": "2026-12-23"
+    },
     {
       "name": "high-command-ui",
       "description": "Strategic web-based UI for the High Command MCP Server. Interactive chat interface for real-time campaign management and data visualization.",
@@ -91,30 +306,6 @@
       "updated": "2026-12-21"
     },
     {
-      "name": "bolster",
-      "description": "Bolster: fasten agents into the cluster — Rust k8s control plane (classes, sandboxes, on-demand workers)",
-      "language": "Rust",
-      "topics": [
-        "agents",
-        "ai",
-        "control-plane",
-        "dataknife",
-        "hermes",
-        "kubernetes",
-        "llm",
-        "operator",
-        "rust",
-        "tang"
-      ],
-      "category": "Agents",
-      "status": "Active",
-      "stars": 1,
-      "github": "https://github.com/DataKnifeAI/bolster",
-      "gitlab": "https://gitlab.com/dk-raas/dkai/agents/bolster",
-      "homepage": null,
-      "updated": "2026-12-21"
-    },
-    {
       "name": "nojutsu",
       "description": "Nojutsu: household home center for projects, goals, and family tools. DockFire is the sister services site.",
       "language": "CSS",
@@ -127,7 +318,7 @@
       ],
       "category": "Apps",
       "status": "Active",
-      "stars": 0,
+      "stars": 1,
       "github": "https://github.com/DataKnifeAI/nojutsu",
       "gitlab": "https://gitlab.com/dk-raas/dkai/tools/nojutsu",
       "homepage": null,
@@ -199,48 +390,6 @@
       "updated": "2026-12-20"
     },
     {
-      "name": "freya-web",
-      "description": "Freya Studio UI: Vite/React frontend for freya-api",
-      "language": "JavaScript",
-      "topics": [
-        "agentic",
-        "ai",
-        "freya",
-        "image-generation",
-        "openrouter"
-      ],
-      "category": "Apps",
-      "status": "Active",
-      "stars": 0,
-      "github": "https://github.com/DataKnifeAI/freya-web",
-      "gitlab": "https://gitlab.com/dk-raas/dkai/freya/freya-web",
-      "homepage": null,
-      "updated": "2026-12-20"
-    },
-    {
-      "name": "freya-worker",
-      "description": "Freya diffusion worker: GPU image/video generation engine for freya-api",
-      "language": "Rust",
-      "topics": [
-        "ai",
-        "civitai",
-        "freya",
-        "gpu",
-        "image-generation",
-        "lora",
-        "rust",
-        "stable-diffusion",
-        "vllm"
-      ],
-      "category": "Apps",
-      "status": null,
-      "stars": 0,
-      "github": "https://github.com/DataKnifeAI/freya-worker",
-      "gitlab": "https://gitlab.com/dk-raas/dkai/freya/freya-worker",
-      "homepage": null,
-      "updated": "2026-12-20"
-    },
-    {
       "name": "sunobe",
       "description": "Sunobe: the drawn-out bar (shared lint, test, review, publish, and deploy)",
       "language": "Python",
@@ -290,19 +439,6 @@
       "status": null,
       "stars": 0,
       "github": "https://github.com/DataKnifeAI/harlond",
-      "gitlab": null,
-      "homepage": null,
-      "updated": "2026-12-20"
-    },
-    {
-      "name": "nojutsu-mcp",
-      "description": "Hermes MCP for Nojutsu: post bill identities (no amounts).",
-      "language": "Python",
-      "topics": [],
-      "category": "MCP",
-      "status": null,
-      "stars": 0,
-      "github": "https://github.com/DataKnifeAI/nojutsu-mcp",
       "gitlab": null,
       "homepage": null,
       "updated": "2026-12-20"
@@ -389,27 +525,6 @@
       "updated": "2026-12-19"
     },
     {
-      "name": "gitops-tools",
-      "description": "GitOps repository for deploying managed Kubernetes tools (Harbor, etc.) to nprd-apps cluster",
-      "language": "Shell",
-      "topics": [
-        "fleet",
-        "gitops",
-        "harbor",
-        "helm",
-        "infrastructure",
-        "kubernetes",
-        "rancher"
-      ],
-      "category": "Platform",
-      "status": null,
-      "stars": 0,
-      "github": "https://github.com/DataKnifeAI/gitops-tools",
-      "gitlab": "https://gitlab.com/dk-raas/dkai/devops/gitops-tools",
-      "homepage": null,
-      "updated": "2026-12-19"
-    },
-    {
       "name": "rancher-manager-mcp",
       "description": "MCP Server for Rancher Manager API with stdio and HTTP transport support",
       "language": "Go",
@@ -492,25 +607,6 @@
       "updated": "2026-12-19"
     },
     {
-      "name": "agent-skills",
-      "description": "Shared Cursor/agent skills for DataKnifeAI projects",
-      "language": "Shell",
-      "topics": [
-        "agents",
-        "ai",
-        "automation",
-        "cursor",
-        "skills"
-      ],
-      "category": "Agents",
-      "status": null,
-      "stars": 0,
-      "github": "https://github.com/DataKnifeAI/agent-skills",
-      "gitlab": null,
-      "homepage": null,
-      "updated": "2026-12-19"
-    },
-    {
       "name": "agent-workspace",
       "description": "Starting workspace repository for Cursor Cloud Agents (managed and self-hosted pools)",
       "language": "Shell",
@@ -528,29 +624,6 @@
       "github": "https://github.com/DataKnifeAI/agent-workspace",
       "gitlab": null,
       "homepage": null,
-      "updated": "2026-12-19"
-    },
-    {
-      "name": "billet",
-      "description": "Billet: local inference stock for the Tang fleet — Hermes Agent + vLLM on your GPU",
-      "language": "Shell",
-      "topics": [
-        "agents",
-        "ai",
-        "dataknife",
-        "hermes",
-        "llm",
-        "local-llm",
-        "shell",
-        "tang",
-        "vllm"
-      ],
-      "category": "Agents",
-      "status": "Active",
-      "stars": 0,
-      "github": "https://github.com/DataKnifeAI/billet",
-      "gitlab": null,
-      "homepage": "https://dataknifeai.github.io/billet/",
       "updated": "2026-12-19"
     },
     {
@@ -609,31 +682,9 @@
         "tang"
       ],
       "category": "Agents",
-      "status": null,
+      "status": "Active",
       "stars": 0,
       "github": "https://github.com/DataKnifeAI/hamon",
-      "gitlab": null,
-      "homepage": null,
-      "updated": "2026-12-19"
-    },
-    {
-      "name": "ripknife",
-      "description": "Rip Blu-ray and DVD from a slot drive into a media library.",
-      "language": "Python",
-      "topics": [
-        "bluray",
-        "disc-ripper",
-        "dvd",
-        "makemkv",
-        "media-library",
-        "optical-disc",
-        "plex",
-        "python"
-      ],
-      "category": "Platform",
-      "status": null,
-      "stars": 0,
-      "github": "https://github.com/DataKnifeAI/ripknife",
       "gitlab": null,
       "homepage": null,
       "updated": "2026-12-19"
@@ -818,7 +869,7 @@
         "verification"
       ],
       "category": "Agents",
-      "status": null,
+      "status": "Active",
       "stars": 0,
       "github": "https://github.com/DataKnifeAI/tang",
       "gitlab": null,
@@ -921,27 +972,6 @@
       "stars": 0,
       "github": "https://github.com/DataKnifeAI/stoat-admin",
       "gitlab": null,
-      "homepage": null,
-      "updated": "2026-12-19"
-    },
-    {
-      "name": "freya-api",
-      "description": "Freya Studio API: HTTP /v1 backend and packs for Freya",
-      "language": "Rust",
-      "topics": [
-        "agentic",
-        "ai",
-        "freya",
-        "image-generation",
-        "lora",
-        "openrouter",
-        "rust"
-      ],
-      "category": "Apps",
-      "status": null,
-      "stars": 0,
-      "github": "https://github.com/DataKnifeAI/freya-api",
-      "gitlab": "https://gitlab.com/dk-raas/dkai/freya/freya-api",
       "homepage": null,
       "updated": "2026-12-19"
     },

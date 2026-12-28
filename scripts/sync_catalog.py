@@ -69,6 +69,12 @@ CATEGORIES = {
     "tang": "Agents",
     "timesplice": "Apps",
     "dont-ship": "Apps",
+    "fumibashi": "Platform",
+    "hadori": "Platform",
+    "ripknife": "Platform",
+    "gitops-fleet": "Platform",
+    "stoat-admin": "Platform",
+    "nojutsu-mcp": "MCP",
 }
 
 CATEGORY_ORDER = ["Agents", "MCP", "Platform", "Apps"]
@@ -87,6 +93,12 @@ STATUS = {
     "palworld-operator": "Beta",
     "high-command-ui": "Live",
     "dont-ship": "Live",
+    "hadori": "Active",
+    "fumibashi": "Active",
+    "hamon": "Active",
+    "tang": "Active",
+    "ripknife": "Active",
+    "nojutsu-mcp": "Active",
 }
 
 LIVE = {
@@ -103,14 +115,8 @@ DESCRIPTIONS = {
     "hamon": "Hamon: observe the temper line — agent status board (k8s · Cursor/Hermes · issue backlog)",
     "bolster": "Bolster: fasten agents into the cluster — Rust k8s control plane (classes, sandboxes, on-demand workers)",
     "inferge": "Inferge: inference forged — RSI plane with work board, OpenRouter triage, and warm workers for the DataKnifeAI fleet.",
-}
-
-# Public GitLab project path until that mirror is renamed.
-GITLAB_MIRROR_ALIAS = {
-    "inferge": "slashbay",
-    "billet": "coldberth",
-    "bolster": "helmrail",
-    "hamon": "fleetshade",
+    "hadori": "Hadori: live UI/CLI sweep — daily user-side QA, not the Sayagaki review loop.",
+    "fumibashi": "Fumibashi: the letter-bridge — official Proton Mail Bridge in a container.",
 }
 
 
@@ -218,13 +224,8 @@ def catalog_description(name: str, raw: str) -> str:
 
 
 def gitlab_mirror(name: str, gitlab_by_name: dict[str, dict]) -> dict | None:
-    mirror = gitlab_by_name.get(name)
-    if mirror:
-        return mirror
-    alias = GITLAB_MIRROR_ALIAS.get(name)
-    if not alias:
-        return None
-    return gitlab_by_name.get(alias)
+    """Match the GitHub slug to a public GitLab project path (last segment)."""
+    return gitlab_by_name.get(name)
 
 
 def main() -> None:

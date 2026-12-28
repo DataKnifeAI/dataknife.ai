@@ -51,5 +51,26 @@ class SkipNamesTests(unittest.TestCase):
         self.assertIn("github-workflows", _MOD.SKIP_NAMES)
 
 
+class CatalogMapsTests(unittest.TestCase):
+    def test_gitlab_mirror_uses_github_slug(self) -> None:
+        by_name = {
+            "bolster": {"web_url": "https://gitlab.com/dk-raas/dkai/agents/bolster"},
+        }
+        self.assertEqual(
+            _MOD.gitlab_mirror("bolster", by_name)["web_url"],
+            "https://gitlab.com/dk-raas/dkai/agents/bolster",
+        )
+        self.assertIsNone(_MOD.gitlab_mirror("inferge", by_name))
+        self.assertFalse(hasattr(_MOD, "GITLAB_MIRROR_ALIAS"))
+
+    def test_categories_for_new_public_products(self) -> None:
+        self.assertEqual(_MOD.category_for("hadori"), "Platform")
+        self.assertEqual(_MOD.category_for("fumibashi"), "Platform")
+        self.assertEqual(_MOD.category_for("hamon"), "Agents")
+        self.assertEqual(_MOD.category_for("nojutsu-mcp"), "MCP")
+        self.assertEqual(_MOD.STATUS["hadori"], "Active")
+        self.assertEqual(_MOD.STATUS["fumibashi"], "Active")
+
+
 if __name__ == "__main__":
     unittest.main()
